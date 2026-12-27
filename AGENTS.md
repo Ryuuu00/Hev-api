@@ -8,11 +8,11 @@ Repository for the backend API, server services, database models, and integratio
 
 ## Key Specifications & Standards
 - Refer to `Hev-specs` for specifications:
-  - [business-logic-v1.0.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/business-logic-v1.0.md) for requirements and user access levels.
-  - [git-guidelines.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/git-guidelines.md) for commit and versioning standards.
+  - [business-logic-v1.0.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/analysis/business-logic-v1.0.md) for requirements and user access levels.
+  - [git-guidelines.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/development/git-guidelines.md) for commit and versioning standards.
 - Privacy & Security:
   - Enforce Security and Privacy by Design (Data Privacy Act compliance, location protection, retention limits, consent management).
-  - Enforce authentication (e.g. Google Sign-In) and role-based access control (User Levels A–E).
+  - Enforce authentication (e.g. Google Sign-In) and role-based access control (User Levels Aâ€“E).
 
 ## Commit Guidelines
 - Format: `scope: Imperative summary`
