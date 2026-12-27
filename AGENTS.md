@@ -25,5 +25,5 @@ Repository for the backend API, server services, database models, and integratio
 
 ## Versioning & Branching
 - Branching workflow: `main` (feature development & unit testing) -> `beta` (QA / system testing) -> `release` (integration testing / candidate iteration) -> production.
-- Release tag format: `BCN.0X.Y.00Z` (where `0X` = major, `Y` = maintenance/minor, `00Z` = weekly build increment).
+- Release tag format: `BLZ.0X.Y.00Z` (where `0X` = major, `Y` = maintenance/minor, `00Z` = weekly build increment).
 
